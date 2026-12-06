@@ -1,0 +1,21 @@
+name: Verify the Skills over MCP catalog
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24.22.1'
+      - name: Install pinned test packages
+        run: npm ci --ignore-scripts --no-fund --no-audit
+      - name: Check both stdio revisions and loopback HTTP
+        run: |
+          sudo unshare -n -- bash -c 'ip link set lo up; exec runuser -u "$1" -- bash verify-local.sh' isolate "$(id -un)"

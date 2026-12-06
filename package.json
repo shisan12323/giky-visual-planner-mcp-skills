@@ -1,0 +1,22 @@
+{
+  "name": "giky-visual-planner-mcp-skills",
+  "version": "0.1.0",
+  "description": "Local MCP Skills catalog for Giky API visual planning",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=20"},
+  "scripts": {
+    "start": "node server.mjs",
+    "verify": "node verify.mjs"
+  },
+  "dependencies": {
+    "@hono/node-server": "2.1.11",
+    "@modelcontextprotocol/hono": "2.0.2",
+    "@modelcontextprotocol/server": "2.4.0",
+    "hono": "4.13.23"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "2.4.0",
+    "@modelcontextprotocol/conformance": "0.1.16"
+  }
+}

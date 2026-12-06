@@ -1,0 +1,27 @@
+{
+  "repository": "https://github.com/shisan12323/giky-api-claude-code",
+  "commit": "1efedd965dc7fd7d8828892a42f85a3c856f07d9",
+  "sourcePublicLicense": null,
+  "skills": {
+    "giky-b2b-explainer-motion": "90f9162068df97d5837f010e17636e818ef17be334bd26daed0a45f1d93c958c",
+    "giky-brand-original-illustration": "1cfe5a0c68ba632388f30fe79cc6d914e19bab4c3508a967746de4ca880896c6",
+    "giky-brand-template-adaptation": "19bc840149f235551ca3d4c577db5d5413567f03f0fb88289a15fccdec656f37",
+    "giky-campaign-key-visual-parallax": "362636663e4c275afc416f7da604e25c6e80bcfcc60c8533202fd8487cbc541c",
+    "giky-catalog-detail-motion": "5266a9d32946ad6a9659962cd2f99f779343c8a1f93458acde0f319ce055d626",
+    "giky-category-banner": "b516bb187075058830a114077c42a919090fedea1c8b55fa94231b698f596739",
+    "giky-event-motion-backdrop": "6d09c7b0eee55a2b47c5b8f061851abda579f4f6e7cad3ff2c4e0b3179c58020",
+    "giky-game-store-atmosphere": "9cc22e9ee1ae7f36166b62eb50300f6a898abab0bfba8991cecc8ad4f952de50",
+    "giky-landing-hero": "bfd78e14d375671cbf687513599ed375bb19e38ff5b1408105f45b63febc54e3",
+    "giky-listing-variants": "beb25f92fdb4d55599c09c2cc09fcb2ec0ce80253e8fc0cfe1df94552d510646",
+    "giky-marketplace-seasonal": "631567f5fc5922dfaff135fc3f1d2627da21960ea55f30a4079a05257805e591",
+    "giky-paid-social-concepts": "632cdb6188da9cae19af9d5dcfce564af9b00d395d23006b56a9fbc530e6125a",
+    "giky-pdp-image-animation": "5255654e9b72bb6da14f975afb015b48f7403247e1af15eca7ca970ba63e9c26",
+    "giky-pitch-storyboard-keyframes": "1dd0c5e5b0d483d36a0ae6296bbfcf00aefe3661f6544debd0560efc421b6e76",
+    "giky-product-launch-reveal": "898ae28edaa469063b869941f90715495b5b7563dceb36694ab48b88a55db7f4",
+    "giky-product-photo-prop-cleanup": "cfbf7456dbe8f6be5b0d276d742a59ce496fb32f0fe29c55c9f73035110aa41d",
+    "giky-real-estate-render-motion": "fddd299f86a5161180bc364acc19dcb7d649b2c77ff6f11079361b083ce4e3e3",
+    "giky-restaurant-social-loop": "f382fcc879a3d2444df1c3810c396406f387c0f8b2a4b95fd470483435473e70",
+    "giky-sku-lifestyle": "943d4cb4a328469d44045d858b9769a13367db45a3f3e078872c14ea9061d977",
+    "giky-social-static-to-motion": "465e5d51c739be59ff346ab0b691a71b4bfd27e34fda56d586dfa2f52260eecd"
+  }
+}
