@@ -30,6 +30,8 @@ For a loopback HTTP client, start `node server.mjs --http 4174` and connect to `
 
 Select `giky-sku-lifestyle` for a fictional kitchen product. Give the host a synthetic product brief and ask it to list suitable shot concepts, input files and review decisions. Review that plan before making any separate media request.
 
+For a narrated explainer, the `giky-b2b-explainer-motion` skill also ships an [edit review checklist](skills/giky-b2b-explainer-motion/references/edit-review.md) that a client can retrieve as a supporting file.
+
 The server supplies text and per-file digests. It performs no model inference, media generation or billable action. Pricing, credentials and model availability for any later API use are documented at [Giky API](https://gikyapi.com/docs/).
 
 ## Verify the package
