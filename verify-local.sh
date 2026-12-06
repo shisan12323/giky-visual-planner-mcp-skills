@@ -31,5 +31,5 @@ fi
 
 node verify.mjs "$endpoint"
 for scenario in sep-2640-skills-enumeration sep-2640-skills-manifest sep-2640-skills-directory; do
-    ./node_modules/.bin/conformance server --url "$endpoint" --scenario "$scenario" --spec-version 2026-07-28
+    ./node_modules/.bin/conformance server --url "$endpoint" --scenario "$scenario" --spec-version 2026-07-28 --force
 done
